@@ -29,6 +29,7 @@ import {
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip, Legend } from "recharts";
+import { Analytics } from '@vercel/analytics/react';
 
 // --- Types ---
 interface User {
@@ -1729,6 +1730,7 @@ export default function App() {
 
   return (
     <Router>
+      <Analytics />
       <div className="min-h-screen bg-gray-50 flex">
         <Sidebar user={user} onLogout={handleLogout} notifications={notifications} />
         
